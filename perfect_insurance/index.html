@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Perfect Insurance | Protect What Matters</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="app">
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="Perfect Insurance home"><span class="brand-icon">✦</span><span><b>Perfect Insurance</b><small>Secure today. Brighter tomorrow.</small></span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+    <nav id="mainNav">
+      <a href="#home" data-nav="home">Insurance Options</a><a href="#plans" data-nav="plans">Plans</a><a href="#support" data-nav="support">Support</a><a href="#login" data-nav="login" id="logoutLink">Log out</a>
+      <button class="nav-cta" data-go="details">Get a quote <span>↗</span></button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page active login-page" id="page-login">
+      <div class="login-shell">
+        <div class="login-visual">
+          <div class="login-visual-brand"><span class="brand-icon">✦</span><span><b>Perfect Insurance</b><small>Secure today. Brighter tomorrow.</small></span></div>
+          <div class="login-visual-content"><div class="eyebrow light">PROTECTION FOR WHAT MATTERS</div><h1>Confidence for today.<br><span>Security for tomorrow.</span></h1><p>Explore health and term life insurance options with a simple, guided application journey.</p><div class="login-trust"><span>✓</span> Clear plan options <span>✓</span> Guided quote journey</div></div>
+          <div class="login-art-shield">✓</div>
+        </div>
+        <form class="login-card" id="loginForm">
+          <div class="eyebrow">WELCOME BACK</div><h2>Sign in to continue</h2><p class="login-subtitle">Enter your practice account credentials.</p>
+          <label>Username *<input id="loginUsername" name="username" autocomplete="username" placeholder="Enter username" required></label>
+          <label>Password *<div class="password-wrap"><input id="loginPassword" name="password" type="password" autocomplete="current-password" placeholder="Enter password" required><button type="button" id="togglePassword" class="password-toggle">Show</button></div></label>
+          <small id="loginError" class="error" role="alert"></small>
+          <button type="submit" class="btn primary full">Sign in <span>→</span></button>
+          <div class="credentials-box"><b>Test credentials</b><span>Username: <code>testuser</code></span><span>Password: <code>Perfect@123</code></span></div>
+          <p class="login-footnote">Training website access only. Do not use a real password.</p>
+        </form>
+      </div>
+    </section>
+    <section class="page" id="page-home">
+      <section class="hero">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="eyebrow-dot"></span> INSURANCE MADE SIMPLE</div>
+          <h1>Protect what matters.<br><span>Live life confidently.</span></h1>
+          <p>Thoughtful protection for your health, family, vehicle and journeys. Explore cover options designed around real life.</p>
+          <div class="hero-actions"><button class="btn primary" data-go="plans">Explore plans <span>→</span></button><button class="btn secondary" data-go="details">Get a quote</button></div>
+          <div class="trust-row"><div class="trust-icon">✓</div><div><b>Simple, guided process</b><small>Compare options at your own pace</small></div><div class="trust-icon">♧</div><div><b>Support when it matters</b><small>Help at every step</small></div></div>
+        </div>
+        <div class="hero-art">
+          <div class="sun"></div><div class="hero-orbit orbit-one"></div><div class="hero-orbit orbit-two"></div>
+          <div class="shield">✓</div><div class="hero-family"><div class="person person-one"></div><div class="person person-two"></div><div class="person person-three"></div></div>
+          <div class="floating-card card-top"><span class="mini-icon pink">♥</span><span><b>Health first</b><small>Care for your family</small></span></div>
+          <div class="floating-card card-bottom"><span class="mini-icon green">✓</span><span><b>Protection that fits</b><small>Plans for every milestone</small></span></div>
+          <div class="art-caption">Your tomorrow, protected.</div>
+        </div>
+      </section>
+      <section class="section">
+        <div class="section-heading"><div><div class="eyebrow">FIND YOUR COVER</div><h2>Protection for every part of life</h2><p>Choose a category to get started with a guided quote.</p></div><a href="#plans" class="text-link">View all plans ↗</a></div>
+        <div class="product-grid">
+          <article class="product-card health"><div class="product-icon">♥</div><span class="pill">POPULAR</span><h3>Health Insurance</h3><p>Hospitalisation and medical care for you and your loved ones.</p><button class="card-link" data-category="Health Insurance">Explore health cover <span>→</span></button></article>
+          <article class="product-card life"><div class="product-icon">♧</div><h3>Term Life Insurance</h3><p>Help protect your family's financial future with life cover.</p><button class="card-link" data-category="Term Life Insurance">Explore life cover <span>→</span></button></article>
+        </div>
+      </section>
+      <section class="banner"><div><div class="eyebrow light">YOUR NEXT STEP</div><h2>A little preparation can make a big difference.</h2><p>Tell us what you need and explore available options in minutes.</p></div><button class="btn white" data-go="details">Start your quote →</button></section>
+    </section>
+
+    <section class="page" id="page-plans">
+      <div class="page-intro"><div class="eyebrow">OUR COVER OPTIONS</div><h1>Choose protection that fits your life.</h1><p>Explore the categories below. Explore sample plans and premiums. These are not live insurer quotes.</p></div>
+      <div class="product-grid large-grid">
+        <article class="product-card health"><div class="product-icon">♥</div><h3>Health Insurance</h3><p>Individual and family medical cover options with hospitalisation benefits.</p><button class="btn primary full" data-category="Health Insurance">Get health quote →</button></article>
+        <article class="product-card life"><div class="product-icon">♧</div><h3>Term Life Insurance</h3><p>Life cover options based on age, income and selected coverage.</p><button class="btn primary full" data-category="Term Life Insurance">Get term quote →</button></article>
+      </div>
+    </section>
+
+    <section class="page" id="page-details">
+      <div class="workflow"><div class="step active"><span>1</span><b>Your details</b></div><i></i><div class="step"><span>2</span><b>Choose a plan</b></div><i></i><div class="step"><span>3</span><b>Review quote</b></div><i></i><div class="step"><span>4</span><b>Summary</b></div></div>
+      <div class="form-layout"><aside class="form-aside"><div class="aside-symbol">✦</div><h2>Let's find your cover.</h2><p>A few details help us show relevant available options. Fields marked * are required.</p><div class="aside-note">🔒 <span><b>Your information</b><small>Your information stays in this browser session.</small></span></div></aside>
+        <form class="form-card" id="detailsForm" novalidate><div class="form-title"><div><div class="eyebrow">STEP 01 / CUSTOMER PROFILE</div><h2>Tell us about yourself</h2><p>Enter your information to continue.</p></div><span class="required-note">* Required fields</span></div>
+          <div class="field-grid">
+            <label>Full name *<input id="fullName" name="fullName" placeholder="Enter full name" required minlength="2"><small class="error"></small></label>
+            <label>Date of birth *<input id="dob" name="dob" type="text" inputmode="numeric" placeholder="DD-MM-YYYY" maxlength="10" pattern="\\d{2}-\\d{2}-\\d{4}" required><small class="error"></small></label>
+            <fieldset class="gender-field" id="genderField"><legend>Gender *</legend><div class="radio-options"><label><input type="radio" id="genderMale" name="gender" value="Male"> Male</label><label><input type="radio" id="genderFemale" name="gender" value="Female"> Female</label><label><input type="radio" id="genderOther" name="gender" value="Other"> Other</label></div><small class="error" id="genderError"></small></fieldset>
+            <label>Email address *<input id="email" name="email" type="email" placeholder="you@example.com" required><small class="error"></small></label>
+            <label>Mobile number *<input id="mobile" name="mobile" inputmode="numeric" maxlength="10" placeholder="10-digit mobile number" required><small class="error"></small></label>
+            <label>Insurance type *<select id="category" name="category" required><option value="">Select insurance type</option><option>Health Insurance</option><option>Term Life Insurance</option></select><small class="error"></small></label>
+            <label class="wide">Residential address *<input id="address" name="address" placeholder="House / street / area" required><small class="error"></small></label>
+            <label>City *<input id="city" name="city" placeholder="Your city" required><small class="error"></small></label>
+            <label>PIN code *<input id="pin" name="pin" inputmode="numeric" maxlength="6" placeholder="6-digit PIN code" required><small class="error"></small></label>
+            <label>Annual income<select id="income" name="income"><option value="">Select income range</option><option>Below ₹3 lakh</option><option>₹3–5 lakh</option><option>₹5–10 lakh</option><option>Above ₹10 lakh</option></select></label>
+            <label>Cover amount<select id="cover" name="cover"><option value="500000">₹5 lakh</option><option value="1000000">₹10 lakh</option><option value="2500000">₹25 lakh</option><option value="5000000">₹50 lakh</option><option value="10000000">₹1 crore</option></select></label>
+          </div>
+          <label class="check-line"><input type="checkbox" id="consent" required> I confirm these details are entered for this training website. *</label><small id="consentError" class="error"></small>
+          <div class="form-actions"><button type="reset" class="btn secondary">Clear form</button><button type="submit" class="btn primary">Continue to plans →</button></div>
+        </form>
+      </div>
+    </section>
+
+    <section class="page" id="page-quote">
+      <div class="workflow"><div class="step done"><span>✓</span><b>Your details</b></div><i></i><div class="step active"><span>2</span><b>Choose a plan</b></div><i></i><div class="step"><span>3</span><b>Review quote</b></div><i></i><div class="step"><span>4</span><b>Summary</b></div></div>
+      <div class="page-intro compact"><div class="eyebrow">STEP 02 / PLAN SELECTION</div><h1>Explore your plan options.</h1><p>Choose a sample plan for <b id="quoteCategory">Health Insurance</b>. Prices are illustrative and for testing only.</p></div>
+      <div class="quote-controls"><label>Coverage amount<select id="quoteCover"><option value="500000">₹5 lakh</option><option value="1000000">₹10 lakh</option><option value="2500000">₹25 lakh</option><option value="5000000">₹50 lakh</option><option value="10000000">₹1 crore</option></select></label><label>Policy duration<select id="duration"><option value="1">1 year</option><option value="2">2 years</option><option value="3">3 years</option><option value="5">5 years</option></select></label><label>Plan type<select id="planType"><option>Essential Care</option><option>Family Secure</option><option>Complete Protection</option></select></label></div>
+      <div class="plan-grid" id="planGrid"></div>
+      <div class="form-actions"><button class="btn secondary" data-go="details">← Edit details</button><button class="btn primary" id="reviewQuote">Review quote →</button></div>
+    </section>
+
+    <section class="page" id="page-review">
+      <div class="workflow"><div class="step done"><span>✓</span><b>Your details</b></div><i></i><div class="step done"><span>✓</span><b>Choose a plan</b></div><i></i><div class="step active"><span>3</span><b>Review quote</b></div><i></i><div class="step"><span>4</span><b>Summary</b></div></div>
+      <div class="page-intro compact"><div class="eyebrow">STEP 03 / QUOTE REVIEW</div><h1>Your quote at a glance.</h1><p>Review the selected sample plan and sample premium breakdown.</p></div>
+      <div class="review-layout"><div class="panel"><h3>Selected plan</h3><div class="selected-plan"><div class="product-icon">✦</div><div><span class="pill">YOUR SELECTION</span><h2 id="reviewPlanName">Family Secure</h2><p id="reviewPlanDesc">A balanced sample protection plan</p></div></div><div class="benefit-list"><div>✓ <span>Coverage amount</span><b id="reviewCover">₹10 lakh</b></div><div>✓ <span>Policy duration</span><b id="reviewDuration">1 year</b></div><div>✓ <span>Plan category</span><b id="reviewCategory">Health Insurance</b></div></div></div><div class="panel premium-panel"><div class="eyebrow">ILLUSTRATIVE PREMIUM</div><h2 id="premiumTotal">₹8,210 <small>/ year</small></h2><p>Estimated amount for this training website.</p><hr><div class="price-row"><span>Base premium</span><b id="basePremium">₹6,958</b></div><div class="price-row"><span>GST (18%)</span><b id="gstPremium">₹1,252</b></div><div class="price-row total"><span>Total premium</span><b id="totalPremium">₹8,210</b></div><p class="tiny">Actual premiums depend on insurer rules, underwriting and policy terms. No payment is collected on this website.</p></div></div>
+      <div class="form-actions"><button class="btn secondary" data-go="quote">← Change plan</button><button class="btn primary" id="toSummary">Continue to summary →</button></div>
+    </section>
+
+    <section class="page" id="page-summary">
+      <div class="success-banner"><div class="success-check">✓</div><div><div class="eyebrow">APPLICATION SUMMARY</div><h1>Your application summary is ready.</h1><p>Review your application details before finishing.</p></div></div>
+      <div class="summary-grid"><div class="panel"><div class="panel-heading"><h3>Personal details</h3><button class="text-link" data-go="details">Edit details</button></div><dl id="personalSummary"></dl></div><div class="panel"><div class="panel-heading"><h3>Plan details</h3><button class="text-link" data-go="quote">Change plan</button></div><dl id="planSummary"></dl><div class="summary-premium"><span>Illustrative annual premium</span><b id="summaryPremium">₹8,210</b></div></div></div>
+      <div class="declaration panel"><label class="check-line"><input type="checkbox" id="declaration"> I confirm that I have reviewed my application details.</label><small id="declarationError" class="error"></small><div class="form-actions"><button class="btn secondary" data-go="review">← Back to quote</button><button class="btn primary" id="submitApplication">Submit application</button></div></div>
+      <div id="submissionMessage" class="submission-success" role="status" hidden><div class="success-check">✓</div><h1>Application Submitted Successfully</h1><p>Thank you for completing your application.</p></div>
+    </section>
+    <section class="page" id="page-support"><div class="page-intro"><div class="eyebrow">HELP & SUPPORT</div><h1>How can we help?</h1><p>Use this sample support form to practise field validation and success messages.</p></div><form class="form-card support-form" id="supportForm"><div class="field-grid"><label>Full name *<input id="supportName" required placeholder="Your name"></label><label>Email address *<input id="supportEmail" type="email" required placeholder="you@example.com"></label><label>Topic *<select id="supportTopic" required><option value="">Choose a topic</option><option>Health Insurance</option><option>Term Life Insurance</option><option>Website feedback</option></select></label><label class="wide">Your message *<textarea id="supportMessage" required rows="4" placeholder="How can we help?"></textarea></label></div><div class="form-actions"><button class="btn primary" type="submit">Send enquiry →</button></div><div id="supportNotice" class="notice" hidden role="status"></div></form></section>
+  </main>
+  <footer><div class="footer-brand"><span class="brand-icon">✦</span><b>Perfect Insurance</b></div><div><a href="#support">Support</a><a href="#plans">Insurance plans</a></div><small>© 2026 Perfect Insurance</small></footer>
+</div>
+<script src="app.js"></script>
+</body></html>

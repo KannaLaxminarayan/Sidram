@@ -1,0 +1,396 @@
+[
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "login-functionality;successful-login-with-valid-credentials",
+        "keyword": "Scenario",
+        "line": 6,
+        "name": "Successful login with valid credentials",
+        "steps": [
+          {
+            "result": {
+              "status": "passed",
+              "duration": 944730400
+            },
+            "keyword": "Before",
+            "hidden": true
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 308980400
+            },
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "user need to navigate on \"https://www.saucedemo.com/\"",
+            "match": {
+              "location": "src\\stepDefinitions\\loginSteps.ts:7"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 125582499
+            },
+            "arguments": [],
+            "keyword": "When ",
+            "line": 7,
+            "name": "user enters  username as \"standard_user\"",
+            "match": {
+              "location": "src\\stepDefinitions\\loginSteps.ts:13"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 25970100
+            },
+            "arguments": [],
+            "keyword": "When ",
+            "line": 8,
+            "name": "user password as \"secret_sauce\"",
+            "match": {
+              "location": "src\\stepDefinitions\\loginSteps.ts:18"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 270371400
+            },
+            "arguments": [],
+            "keyword": "When ",
+            "line": 9,
+            "name": "user click on login button",
+            "match": {
+              "location": "src\\stepDefinitions\\loginSteps.ts:23"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 65865299
+            },
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 10,
+            "name": "user should navigate to next page",
+            "match": {
+              "location": "src\\stepDefinitions\\loginSteps.ts:28"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 422876899
+            },
+            "keyword": "After",
+            "hidden": true
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "login-functionality;successful-login-with-invalid-credentials",
+        "keyword": "Scenario",
+        "line": 21,
+        "name": "Successful login with Invalid credentials",
+        "steps": [
+          {
+            "result": {
+              "status": "passed",
+              "duration": 557048399
+            },
+            "keyword": "Before",
+            "hidden": true
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 272505500
+            },
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "user need to navigate on \"https://www.saucedemo.com/\"",
+            "match": {
+              "location": "src\\stepDefinitions\\loginSteps.ts:7"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 84155099
+            },
+            "arguments": [],
+            "keyword": "When ",
+            "line": 14,
+            "name": "user enters  username as \"standard_user1\"",
+            "match": {
+              "location": "src\\stepDefinitions\\loginSteps.ts:13"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 21947899
+            },
+            "arguments": [],
+            "keyword": "When ",
+            "line": 15,
+            "name": "user password as \"secret_sauce1\"",
+            "match": {
+              "location": "src\\stepDefinitions\\loginSteps.ts:18"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 76522000
+            },
+            "arguments": [],
+            "keyword": "When ",
+            "line": 16,
+            "name": "user click on login button",
+            "match": {
+              "location": "src\\stepDefinitions\\loginSteps.ts:23"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 12424300
+            },
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 17,
+            "name": "user should not navigate to next page",
+            "match": {
+              "location": "src\\stepDefinitions\\loginSteps.ts:33"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 345069899
+            },
+            "keyword": "After",
+            "hidden": true
+          }
+        ],
+        "tags": [
+          {
+            "name": "@Smoke",
+            "line": 12
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "login-functionality;successful-login-with-invalid-credentials",
+        "keyword": "Scenario",
+        "line": 22,
+        "name": "Successful login with Invalid credentials",
+        "steps": [
+          {
+            "result": {
+              "status": "passed",
+              "duration": 560663299
+            },
+            "keyword": "Before",
+            "hidden": true
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 426540700
+            },
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "user need to navigate on \"https://www.saucedemo.com/\"",
+            "match": {
+              "location": "src\\stepDefinitions\\loginSteps.ts:7"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 77415499
+            },
+            "arguments": [],
+            "keyword": "When ",
+            "line": 14,
+            "name": "user enters  username as \"standard_user\"",
+            "match": {
+              "location": "src\\stepDefinitions\\loginSteps.ts:13"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 29679600
+            },
+            "arguments": [],
+            "keyword": "When ",
+            "line": 15,
+            "name": "user password as \"secret_sauce1\"",
+            "match": {
+              "location": "src\\stepDefinitions\\loginSteps.ts:18"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 77008999
+            },
+            "arguments": [],
+            "keyword": "When ",
+            "line": 16,
+            "name": "user click on login button",
+            "match": {
+              "location": "src\\stepDefinitions\\loginSteps.ts:23"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 8380900
+            },
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 17,
+            "name": "user should not navigate to next page",
+            "match": {
+              "location": "src\\stepDefinitions\\loginSteps.ts:33"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 333425200
+            },
+            "keyword": "After",
+            "hidden": true
+          }
+        ],
+        "tags": [
+          {
+            "name": "@Smoke",
+            "line": 12
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "login-functionality;successful-login-with-invalid-credentials",
+        "keyword": "Scenario",
+        "line": 23,
+        "name": "Successful login with Invalid credentials",
+        "steps": [
+          {
+            "result": {
+              "status": "passed",
+              "duration": 504979100
+            },
+            "keyword": "Before",
+            "hidden": true
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 305043300
+            },
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "user need to navigate on \"https://www.saucedemo.com/\"",
+            "match": {
+              "location": "src\\stepDefinitions\\loginSteps.ts:7"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 79465599
+            },
+            "arguments": [],
+            "keyword": "When ",
+            "line": 14,
+            "name": "user enters  username as \"standard_user1\"",
+            "match": {
+              "location": "src\\stepDefinitions\\loginSteps.ts:13"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 28015400
+            },
+            "arguments": [],
+            "keyword": "When ",
+            "line": 15,
+            "name": "user password as \"secret_sauce\"",
+            "match": {
+              "location": "src\\stepDefinitions\\loginSteps.ts:18"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 75965599
+            },
+            "arguments": [],
+            "keyword": "When ",
+            "line": 16,
+            "name": "user click on login button",
+            "match": {
+              "location": "src\\stepDefinitions\\loginSteps.ts:23"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 13569899
+            },
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 17,
+            "name": "user should not navigate to next page",
+            "match": {
+              "location": "src\\stepDefinitions\\loginSteps.ts:33"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 439380800
+            },
+            "keyword": "After",
+            "hidden": true
+          }
+        ],
+        "tags": [
+          {
+            "name": "@Smoke",
+            "line": 12
+          }
+        ],
+        "type": "scenario"
+      }
+    ],
+    "id": "login-functionality",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "Login functionality",
+    "tags": [],
+    "uri": "src\\features\\login.feature"
+  }
+]

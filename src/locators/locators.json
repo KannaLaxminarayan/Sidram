@@ -1,0 +1,10 @@
+{
+    "login":
+    {
+        "username": "//*[@placeholder='Username']",
+        "password": "//*[@placeholder='Password']",
+        "loginButton": "//*[@id='login-button']",
+        "dashboard":"//*[text()='Products']",
+        "InvalidCrdentials":"//*[text()='secret_sauce']"
+    }
+}
